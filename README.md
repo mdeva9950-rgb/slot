@@ -26,7 +26,7 @@ Execute the program using runserver command.
 ## PROGRAM
 ```
 urls.py
--------code---------
+<-------code--------->
 
 from django.contrib import admin
 from django.urls import path
@@ -40,7 +40,7 @@ urlpatterns = [
 ```
 ```
 views.py
--------code---------
+<-------code--------->
 
 from django.shortcuts import render
 
@@ -51,7 +51,7 @@ def timetable(request):
 ```
 ```
 slot.html
----------code---------
+<---------code--------->
 
 <!DOCTYPE html>
 <html> 
